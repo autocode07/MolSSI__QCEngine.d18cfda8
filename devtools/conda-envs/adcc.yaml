@@ -1,0 +1,23 @@
+name: test
+channels:
+  #- adcc
+  - conda-forge
+  - nodefaults
+dependencies:
+  - adcc>=0.15.7
+  - psi4>=1.8.1
+  - conda-forge/label/libint_dev::libint
+
+  # Core
+  - python
+  - py-cpuinfo
+  - psutil
+  - qcelemental >=0.24.0
+  - pydantic=1
+  - msgpack-python
+
+    # Testing
+  - pytest
+  - pytest-cov
+  - codecov
+

@@ -1,0 +1,25 @@
+name: test
+channels:
+  - conda-forge
+dependencies:
+  - mrchem >=1.1=*openmpi*
+  - geometric
+  - optking
+
+    # Core
+  - python
+  - python
+  - pyyaml
+  - py-cpuinfo
+  - psutil
+  - qcelemental>=0.24
+  - pydantic 
+
+    # Testing
+  - pytest
+  - pytest-cov
+  - codecov
+
+  - pip
+  - pip:
+    - pyberny
